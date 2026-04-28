@@ -1,0 +1,6 @@
+antwort = ""
+
+while antwort != "nein":
+    antwort = input("Willst du weitermachen? (ja/nein) ")
+
+print("Tschüss!")
